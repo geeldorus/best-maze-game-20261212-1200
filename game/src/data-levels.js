@@ -22,7 +22,7 @@ export const WORLDS = [
   {
     id: 'star', name: 'The Star Vault', keeper: 'Noctua the Owl Warden',
     blurb: 'The last vaults under the hill: thin air, thick dark, every trick at once.',
-    palette: { floorA: '#303863', floorB: '#293052', wall: '#1a1f3d', wallTop: '#5f6fc4', accent: '#ffe066', glow: '#fff3b0', fog: '#090b18', panel: '#141830' },
+    palette: { floorA: '#3d4780', floorB: '#343e70', wall: '#1e2450', wallTop: '#7c8ce0', accent: '#ffe066', glow: '#fff3b0', fog: '#090b18', panel: '#141830' },
   },
 ];
 

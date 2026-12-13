@@ -8,7 +8,7 @@ import { KEY_KINDS, PICKUPS, WARDEN_STATES } from './data-items.js';
 import { lanternRadius } from './engine.js';
 import { WORLDS } from './data-levels.js';
 
-export const VIEW = { w: 1280, h: 720, mazeX: 24, mazeY: 84, mazeW: 908, mazeH: 612, panelX: 952, panelW: 304 };
+export const VIEW = { w: 1280, h: 720, mazeX: 24, mazeY: 112, mazeW: 908, mazeH: 536, panelX: 952, panelW: 304 };
 
 export function cellSize(run) {
   return Math.min(VIEW.mazeW / run.maze.cols, VIEW.mazeH / run.maze.rows);

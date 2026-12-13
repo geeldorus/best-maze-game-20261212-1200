@@ -8,7 +8,7 @@ import { ENDLESS, LEVELS, levelById } from './data-levels.js';
 import { PHASE, cycleTool, newRun, queuePathTo, say, tick, useTool } from './engine.js';
 import { createInput } from './input-controls.js';
 import { VIEW, cellSize, drawMaze, mazeOrigin } from './render-maze.js';
-import { drawControlsHint, drawPanel, drawTopBar } from './render-hud.js';
+import { drawControlsHint, drawPanel, drawTopBar, drawTotalsStrip } from './render-hud.js';
 import { buttons, drawHelp, drawLost, drawMedals, drawPause, drawSeedPrompt, drawSelect, drawTitle, drawWon } from './render-screens.js';
 import { ensureAudio, setMuted, sfx } from './audio-synth.js';
 import { loadSave, storeSave } from './state.js';
@@ -237,6 +237,7 @@ function frame(now) {
     drawMaze(ctx, run, save, shotFrozen ? 12.5 : t, ghostFor(run));
     drawTopBar(ctx, run, save);
     drawPanel(ctx, run, save);
+    if (phase === PHASE.PLAY || phase === PHASE.TITLE) drawTotalsStrip(ctx, run);
     drawControlsHint(ctx);
   }
   if (phase === PHASE.TITLE) drawTitle(ctx, save, t);

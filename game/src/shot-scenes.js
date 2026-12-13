@@ -45,12 +45,13 @@ function playForward(run, save, seconds, stopAtMapPct = 1) {
 export function stageShot(name) {
   const save = freshSave();
   save.unlocked = 12;
-  save.stars = { 1: 3, 2: 3, 3: 2, 4: 3, 5: 2, 6: 2, 7: 1 };
-  save.bestTime = { 1: 48, 2: 63, 3: 81, 4: 88, 5: 99, 6: 108, 7: 121 };
-  save.bestSteps = { 1: 64, 2: 88, 3: 112, 4: 118, 5: 141, 6: 152, 7: 170 };
-  save.medals = { 'first-door': true, 'hedge-clear': true, 'tide-clear': true, 'three-stars': true, 'keymaster': true };
+  save.stars = { 1: 3, 2: 3, 3: 3, 4: 2, 5: 3, 6: 2, 7: 2, 8: 3, 9: 2, 10: 2, 11: 2 };
+  save.bestTime = { 1: 48, 2: 63, 3: 81, 4: 88, 5: 99, 6: 108, 7: 121, 8: 136, 9: 149, 10: 164, 11: 178 };
+  save.bestSteps = { 1: 64, 2: 88, 3: 112, 4: 118, 5: 141, 6: 152, 7: 170, 8: 196, 9: 218, 10: 244, 11: 271 };
+  save.medals = { 'first-door': true, 'hedge-clear': true, 'tide-clear': true, 'glass-clear': true,
+    'three-stars': true, 'keymaster': true, 'cartographer': true, 'no-touch': true };
   save.upgrades = { boots: 1, lantern: 1, satchel: 1 };
-  save.totals = { steps: 3214, doors: 14, finishes: 7, caught: 3, shards: 11 };
+  save.totals = { steps: 6842, doors: 24, finishes: 11, caught: 6, shards: 21 };
 
   if (name === 'select') {
     const run = newRun(LEVELS[5], LEVELS[5].seed, save);
@@ -58,8 +59,9 @@ export function stageShot(name) {
     return { run, save, phase: PHASE.SELECT };
   }
   if (name === 'glass') {
-    const run = newRun(LEVELS[5], LEVELS[5].seed, save);
-    run.hearts = 5; playForward(run, save, 120, 0.8);
+    // The Glasshouse at full stretch: three moths, tools in the satchel.
+    const run = newRun(LEVELS[8], LEVELS[8].seed, save);
+    run.hearts = 5; playForward(run, save, 120, 0.72);
     return { run, save, phase: PHASE.PLAY };
   }
   if (name === 'won') {
@@ -67,9 +69,10 @@ export function stageShot(name) {
     run.hearts = 5; playForward(run, save, 240);
     return { run, save, phase: run.won ? PHASE.WON : PHASE.PLAY };
   }
-  // Cover: maze 9, the Moth Parliament — three named moths in three states,
-  // tools in hand, a shard gathered, fog, gates and a map three-quarters full.
-  const run = newRun(LEVELS[8], LEVELS[8].seed, save);
-  run.hearts = 5; playForward(run, save, 120, 0.72);
+  // Cover: maze 12, the Twelfth Door, deep in the run — most doors already
+  // open, the star key in hand, four owls in four moods, the map well filled
+  // and the shard hunt still priced against the lantern clock.
+  const run = newRun(LEVELS[11], LEVELS[11].seed, save);
+  run.hearts = 5; playForward(run, save, 120, 0.64);
   return { run, save, phase: PHASE.PLAY };
 }
