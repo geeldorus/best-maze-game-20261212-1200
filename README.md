@@ -19,7 +19,7 @@ plus the endless **Seed Garden**, where any seed grows a new maze.
   Noctua the owl — with readable states over their heads: patrolling,
   alerted `?`, chasing `!`, searching, sleeping `Z`, frozen, stunned. Their
   moods genuinely change the chase; a catch knocks you back toward the entrance.
-- **18 named pickups**: brass/silver/moon/star keys gating matching doors,
+- **21 named pickups** (102 placed across the twelve mazes): brass/silver/moon/star keys gating matching doors,
   star shards the exit wants, lantern oil, hourglasses, ember hearts, chalk,
   exit compass, bark shield, veil cloak, frost bell, wall hammer, return
   rune, map ink, shard magnet, sun seeds — and swift boots, bright wick and
@@ -41,7 +41,12 @@ plus the endless **Seed Garden**, where any seed grows a new maze.
 
 Every run is timed and counted: elapsed clock, lantern time left, steps
 against par, shards, score and hearts are always on the top bar, and the
-parchment map fills in as you explore.
+parchment map fills in as you explore. The side panel carries the progress
+fractions (stars, medals, doors lit, shards, doors and tools this run) and
+prices the standing choice — hunt the remaining shards or bank the exit —
+from the engine's own scoring, while a totals strip along the bottom sums
+the game's content (mazes, cells, doors, traps, gates, pickups, wardens,
+medals) straight from the level and item tables.
 
 ## Running it
 
